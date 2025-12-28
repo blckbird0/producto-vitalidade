@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Diobene</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="top-stripe">
+    <span class="brand">Diobene</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <!-- Bullet points -->
+      <div class="hero-left">
+        <div class="bullet-tab">⚡ Pedido rápido — Un formulario corto en el sitio oficial, sin pasos innecesarios.</div>
+        <div class="bullet-tab">💵 Opción COD — Pago solo después de recibir el envío (si está disponible en la región).</div>
+        <div class="bullet-tab">🔒 Pasaje seguro — Redirigido al sitio oficial para completar el pedido.</div>
+      </div>
+
+      <!-- Producto -->
+      <div class="hero-center">
+        <img class="product-main" src="https://viposidn.com/content/LH6d1EGTZxGDvoE/images/diaxil1.png" alt="Diobene" />
+      </div>
+
+      <!-- Precio + botón -->
+      <div class="hero-right">
+        <h1>Diobene</h1>
+        <div class="price-box">
+          <span class="old-price">Precio anterior: 1698 MXN</span>
+          <span class="new-price">Precio con rebaja: 849 MXN</span>
+        </div>
+        <button class="cta" onclick="goToAffiliate()">Comprar ahora</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Barra inferior -->
+  <footer class="bottom-stripe">
+    <span class="offer">Oferta limitada</span>
+  </footer>
+
+  <script>
+    const AFFILIATE_URL = "https://uh8f8d208auh.uewhbgfvds.cc/?rid=-7EBNQCgQAAHB2XAYABgEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx";
+    function goToAffiliate(){
+      window.open(AFFILIATE_URL, "_blank");
+    }
+  </script>
+</body>
+</html>
